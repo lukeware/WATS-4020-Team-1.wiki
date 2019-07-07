@@ -1,22 +1,22 @@
-# **The User Story**:
+# **User Description**:
 
-Create User stories that focus on the viewpoint of a user who will use or be impacted by the solution, clarifies the reason for the request.Remain solution oriented.please include estimated size with 2-3 criteria for meeting the requirements. 
+
 
  
 
-# **User story Requirements:**
+# **User Profile Request:**
 
 
-User stories should include a user persona, a specific action the user desires In a poetry website and the rational for the request. 
+User create profiles to post poems on the website.
+User wants to create profile with Facebook login info.
+User wants a secure profile
 
 
-**# User story Format:**
+**# User profile Requirements:**
+Form with user name and email for profile creation
+Captcha/Recaptcha for login security
+Link with an option to create a profile with registered Facebook account.
+CMS system that allows users to post poetry 
 
-The format of the User Story is as follows:
 
-As a < role>
-
-I need <requirement or feature>
-
-So that <goal / value>
 
