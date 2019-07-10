@@ -18,7 +18,7 @@ Estimated Size: N/A
 
 Acceptance Criteria: Ability to search for poems by poet's last name. 
 
-4) As a user with low vision, I want to be able to return to home page easily so that I can look up more poems. 
+4) As a user who is done reading a poem, I want to be able to return to home page easily so that I can look up more poems. 
 
 Estimated Size: N/A
 
