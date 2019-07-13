@@ -4,7 +4,7 @@ As a user who is color blind, I want easily distinguishable links, so that I can
 
 **Estimated Size:** 
 * Kat - Small
-* Aric - 
+* Aric - small
 * Georgina - 
 * Nate - 
 
