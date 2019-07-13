@@ -4,7 +4,7 @@
 
 * Kat - 
 * Aric - small
-* Georgina - 
+* Georgina - medium
 * Nate - 
 
 **Acceptance Criteria**:
