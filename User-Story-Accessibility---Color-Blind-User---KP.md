@@ -2,7 +2,7 @@
 
 As a user who is color blind, I want easily distinguishable links, so that I can navigate the site easily.
 
-* **Estimated Size:** 
+**Estimated Size:** 
 * Kat - Small
 * Aric - 
 * Georgina - 
