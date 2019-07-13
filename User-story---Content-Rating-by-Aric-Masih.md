@@ -1,6 +1,11 @@
 **Story**: As a User, I want to rate the content(poems) so that I can inform other readers of the quality of the poem.
 
-**Estimated Size**: N/A
+**Estimated Size**:
+
+* Kat -
+* Aric - small
+* Georgina - 
+* Nate - 
 
 **Acceptance Criteria**:
 * User can rate the poem and leave comments.
