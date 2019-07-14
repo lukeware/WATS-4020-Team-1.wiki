@@ -8,4 +8,4 @@ As a user with low vision, I want the site to have large text and high contrast,
 * Georgina - small
 * Nate
 
-* **Acceptance Criteria:**  Font size will be 12-14pt or larger and page will pass Lighthouse or similar contrast audits.
+**Acceptance Criteria:**  Font size will be 12-14pt or larger and page will pass Lighthouse or similar contrast audits.
