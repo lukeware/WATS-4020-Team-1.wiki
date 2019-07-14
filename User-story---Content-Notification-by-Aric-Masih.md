@@ -2,7 +2,7 @@
 
 **Estimated Size**:
 
-* Kat - 
+* Kat - medium
 * Aric - small
 * Georgina - medium
 * Nate - 
