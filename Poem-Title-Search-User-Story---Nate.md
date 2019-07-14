@@ -10,4 +10,4 @@ Georgina -
 
 Nate - large
 
-Acceptance Criteria: Ability to search for poems by poet's last name. 
+Acceptance Criteria: Ability to search for poems by title. 
