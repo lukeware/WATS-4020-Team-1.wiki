@@ -3,7 +3,7 @@ As a user that is new to poetry, I want a profile that saves my favorite poetry 
 Estimated Size: 
 * Georgina- Medium ( This received a ranking of medium due because I have to add a favorites feature to all the online poetry. Have the favorite feature link to the users profile.) 
 
-* Kat-
+* Kat- Medium 
 * Nate-
 * Aric-
 
