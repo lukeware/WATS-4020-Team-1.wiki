@@ -5,7 +5,7 @@
 * Kat - medium
 * Aric - small
 * Georgina - medium
-* Nate - 
+* Nate - medium
 
 **Acceptance Criteria**:
  * User gets notified via email or text.
