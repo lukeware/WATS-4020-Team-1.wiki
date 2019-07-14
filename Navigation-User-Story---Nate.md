@@ -4,7 +4,7 @@ Navigation User Story
 
 Estimated Size: 
 
-Kat - 
+Kat - medium
 
 Aric - small
 
