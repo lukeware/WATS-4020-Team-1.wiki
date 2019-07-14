@@ -5,7 +5,7 @@ Estimated Size:
 
 * Kat- Medium 
 * Nate- large/medium
-* Aric-
+* Aric- medium
 
 Acceptance Criteria: 
 * Have a favorite poetry list in profile. 
