@@ -4,7 +4,7 @@ Estimated Size:
 * Georgina- Medium ( This received a ranking of medium due because I have to add a favorites feature to all the online poetry. Have the favorite feature link to the users profile.) 
 
 * Kat- Medium 
-* Nate-
+* Nate- large/medium
 * Aric-
 
 Acceptance Criteria: 
