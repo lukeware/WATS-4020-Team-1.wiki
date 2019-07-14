@@ -6,7 +6,7 @@ Estimated Size:
 
 Kat - 
 
-Aric - 
+Aric - small
 
 Georgina - 
 
