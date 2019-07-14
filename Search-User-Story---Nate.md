@@ -2,4 +2,12 @@ As a user who is looking for poems to read, I would want to be able to search fo
 
 Estimated Size: 
 
+Kat - 
+
+Aric - 
+
+Georgina - 
+
+Nate - medium/large
+
 Acceptance Criteria: Ability to search for poems by poet's last name. 
