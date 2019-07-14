@@ -4,7 +4,7 @@ As a user who uses a screen reader, I want to hear the text equivalent for all i
 
 **Estimated Size:** N/A
 * Kat - Small
-* Aric - 
+* Aric - small
 * Georgina -small 
 * Nate - small
 
