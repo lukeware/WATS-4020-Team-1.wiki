@@ -3,7 +3,7 @@ As a user who writes poetry, I want a user profile to Submit Poetry, so that I c
 Estimated Size: 
 
 * Georgina- Large ( I think this is a large request because I will have to create an opportunity for the user to create a profile. I will then have to add a drop down feature in the profile options and create the poetry submission features in the acceptance criteria) 
-* Kat-
+* Kat- Large
 * Nate-
 * Aric-
 
