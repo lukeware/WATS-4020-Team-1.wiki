@@ -2,7 +2,7 @@ As a user who is looking for poems to read, I would want to be able to search fo
 
 Estimated Size: 
 
-Kat - 
+Kat - medium/large
 
 Aric - small / medium 
 
