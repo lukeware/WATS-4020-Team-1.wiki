@@ -5,7 +5,7 @@
 * Kat - medium
 * Aric - small
 * Georgina - 
-* Nate - 
+* Nate - medium
 
 **Acceptance Criteria**:
 * User can rate the poem and leave comments.
