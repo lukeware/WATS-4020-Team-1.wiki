@@ -2,4 +2,9 @@ As a user who is reaching the website for the first time, I want all basic infor
 
 Estimated Size: 
 
+Kat - 
+Aric - 
+Georgina - 
+Nate - medium
+
 Acceptance Criteria: Basic information is housed on homepage. 
