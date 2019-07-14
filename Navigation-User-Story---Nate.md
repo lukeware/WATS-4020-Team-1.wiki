@@ -4,6 +4,11 @@ Navigation User Story
 
 Estimated Size: 
 
+Kat - 
+Aric - 
+Georgina - 
+Nate - medium
+
 Acceptance Criteria: Basic navigation put in place. Navigation bar linking to all locations. All links documented. 
 
 
