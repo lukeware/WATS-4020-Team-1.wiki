@@ -4,7 +4,7 @@ As a user with low vision, I want the site to have large text and high contrast,
 
 **Estimated Size:** 
 * Kat - Small
-* Aric - 
+* Aric - small
 * Georgina - small
 * Nate -small
 
