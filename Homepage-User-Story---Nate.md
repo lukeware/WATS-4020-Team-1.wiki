@@ -4,7 +4,7 @@ Also, as a user I want to be able to easily return to the homepage via a link on
 
 Estimated Size: 
 
-Kat - small
+Kat - medium
 
 Aric - small / medium
 
