@@ -8,7 +8,7 @@ Basic Navigation/architecture is being included in the first sprint so that the 
 
 This should be fairly easy to manage, just time consuming for the developer. All links to planned web pages will need to be added, all menu-bars and media queries should be in place. It seems like a lot, but it is much easier to start with every in place and ready than it is to go back over a completed website and locate the instances where navigation needs to be added. 
 
-
+This would be a medium priority for the dev team. It's relatively straight-forward, as long as pages and nav tools are linked in as they become available, there really shouldn't be a problem and testing the connections is a relatively simple affair. 
 
 
 ***
